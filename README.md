@@ -1,4 +1,4 @@
-New Software -- actually learn backend
+From Corbin: New Software -- actually learn backend
 
 Playlist:
 Let's build an app's backend with AI (Cursor AI, Claude AI, Firebase, GitHub) [backend]
